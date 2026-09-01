@@ -1,31 +1,20 @@
-# Portfolio Website
+Zivora Website
+A modern, responsive web application built to deliver a seamless user experience.
 
-A clean, responsive single-page portfolio website designed to showcase my projects, skills, and contact information.
+Features
+Responsive Design: Fully optimized for mobile, tablet, and desktop devices.
 
-## 🚀 Live Demo
+Fast Performance: Lightweight assets for quick page load times.
 
-Check out the live website hosted on Netlify:  
-**[https://your-site-name.netlify.app](https://your-site-name.netlify.app)**
+Clean UI: Intuitive navigation and modern layout.
 
----
+Tech Stack
+Frontend: HTML5, CSS3, JavaScript
 
-## 🛠️ Built With
+Getting Started
+To get a local copy of this site up and running, follow these steps:
 
-* **HTML5** – Site structure and content
-* **CSS3** – Styling and responsive design
-* **JavaScript** – Interactive elements
-* **Netlify** – Continuous deployment and web hosting
-* **GitHub** – Version control and repository management
-
----
-
-## 📂 Project Structure
-
-```text
-├── index.html        # Main homepage content
-├── README.md         # Project documentation
-├── css/              # Stylesheets
-│   └── style.css
-├── js/               # Scripts
-│   └── main.js
-└── images/           # Profile picture and project media
+Prerequisites
+Ensure you have a web browser installed (e.g., Chrome, Edge, Firefox, Safari).
+git clone https://github.com/your-username/zivora-website.git
+cd zivora-website
